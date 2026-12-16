@@ -1,25 +1,34 @@
 ..
    SPDX-License-Identifier: AGPL-3.0-or-later
 
-   ----------------------------------------------------------------------
-   Copyright © 2024, 2025, 2026  Pellegrino Prevete
+   -------------------------------------------------------
+   Copyright © 2024, 2025, 2026
+               Pellegrino Prevete
 
    All rights reserved
-   ----------------------------------------------------------------------
+   -------------------------------------------------------
 
-   This program is free software: you can redistribute it and/or modify
-   it under the terms of the GNU Affero General Public License as published by
-   the Free Software Foundation, either version 3 of the License, or
-   (at your option) any later version.
+   This program is free software: you can redistribute it
+   and/or modify it under the terms of the
+   GNU Affero General Public License as published by
+   the Free Software Foundation, either version 3 of the
+   License, or (at your option) any later version.
 
-   This program is distributed in the hope that it will be useful,
-   but WITHOUT ANY WARRANTY; without even the implied warranty of
-   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-   GNU Affero General Public License for more details.
+   This program is distributed in the hope that it will
+   be useful, but WITHOUT ANY WARRANTY; without even the
+   implied warranty of MERCHANTABILITY or FITNESS FOR A
+   PARTICULAR PURPOSE.
+   See the GNU Affero General Public License
+   for more details.
 
-   You should have received a copy of the GNU Affero General Public License
-   along with this program.  If not, see <https://www.gnu.org/licenses/>.
+   You should have received a copy of the
+   GNU Affero General Public License
+   along with this program.
+   If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
+.. role:: command(strong)
+.. role:: subcommand(strong)
 
 =================
 fur
@@ -36,19 +45,19 @@ Fallback User Repository
 Synopsis
 ========
 
-fur *[options]* *[packages]*
+:command:`fur` *[options]* *[packages]*
 
 
 Description
 ===========
 
-The fur, acronym for "Fallback User Repository",
+The :command:`fur`, acronym for *Fallback User Repository*,
 is an helper program for the uncensorable, unstoppable
 Ur user repository and application store which
 retrieves and installs binary packages from
 censorable sources, like Github and Gitlab.
 
-Of course the name 'fur' carries other meanings
+Of course the name *fur* carries other meanings
 as well, given the Ur is the DogeOS application store.
 
 I suppose nobody should explain how a fur relates
@@ -58,21 +67,21 @@ to a Doge, no?
 Repo structures
 ================
 
-The fur program supports retrieving binary
+The :command:`fur` program supports retrieving binary
 packages from Github and Gitlab using two different
 structures.
 
-* The "tree" structure foresees the target namespace
+* The *tree* structure foresees the target namespace
   providing a single Git repository (by default the public
-  one is named 'fur', see the -l option below).
+  one is named *fur*, see the *-l* option below).
 
   The only exception to the above rule is the
-  "main" branch, which contains the fur program
+  *main* branch, which contains the :command`fur` program
   source code.
 
-* The "ci" structure foresees having made available in
+* The *ci* structure foresees having made available in
   the universal recipe repository the build platform
-  (currently 'github' or 'gitlab') continuous integration
+  (currently *github* or *gitlab*) continuous integration
   files for one of the supported platforms.
 
 Packages are provided for desktop
@@ -84,6 +93,10 @@ a request can be opened in the issues section
 of the public Fallback User repository
 Github mirror at the link reported below using
 the tag '[Package request]'.
+
+For more information about using the
+Fallback User Repository refer to
+the documentation.
 
 
 Options
@@ -328,9 +341,21 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* ur
-* gur
-* lur
+:man:`ur`
+
+  Ur user repository and application store
+  reference client.
+
+:man:`gur`
+
+  Git\* User Repository mirror management
+  program. Used by :command:`fur` to interact
+  with Github and Gitlab.
+
+:man:`lur`
+
+  Local User Repository, triggers when
+  no fallback binary package is available.
 
 
 .. include:: variables.rst
