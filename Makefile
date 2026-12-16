@@ -344,7 +344,7 @@ build-man-html-pandoc:
 	true; \
 	rm \
 	  -vrf \
-	  "$${PWD}/AUTHORS.html" \
+	  "$${PWD}/AUTHORS.temp.html" \
 	  "$${PWD}/index.temp.html"
 
 
