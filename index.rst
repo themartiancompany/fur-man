@@ -35,7 +35,7 @@ Fallback User Repository (fur) reference client manual pages
 GNU Bash reference client manual
 ==================================
 
-.. [1]  `fur`_
+.. [1]  |fur|_
 
         Reference implementation of the Fallback Ur
         Ur (User Repository) application store reference fallback binary
@@ -45,7 +45,7 @@ GNU Bash reference client manual
 See also
 ============
 
-.. [2]  `ur`_
+.. [2]  |ur|_
 
         Reference implementation of the Ur,
         the decentralized, distributed, uncensorable, undeletable,
@@ -53,19 +53,19 @@ See also
         of Life and DogeOS.
 
 
-.. [3]  `ur-package-info`_
+.. [3]  |ur-package-info|_
 
         Command to retrieve various
         informations about a package published on the
         user repository.
 
 
-.. [4]  `ur-packages`_
+.. [4]  |ur-packages|_
 
         User Repository packages' list management
 
 
-.. [5]  `ur-publishers`_
+.. [5]  |ur-publishers|_
 
         Command through which
         users can update and retrieve the list of the
@@ -73,13 +73,13 @@ See also
         as publishers.
 
 
-.. [6]  `ur-purchase`_
+.. [6]  |ur-purchase|_
 
         Command to make and manage purchases of applications
         of other media on the application store.
 
 
-.. [7]  `pub`_
+.. [7]  |pub|_
 
         Reference program to publish application packages
         on the Ur.
@@ -87,7 +87,9 @@ See also
 
 .. [8]  `Ur documentation`_
 
+
 .. [9]  `Ur Github git repository`_
+
 
 Bugs
 =======
@@ -99,5 +101,6 @@ Copyright
 ============
 
 Copyright Pellegrino Prevete. AGPL-3.0.
+
 
 .. include:: variables.rst
