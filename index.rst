@@ -52,20 +52,51 @@ See also
         permissionless user repository and application store
         of Life and DogeOS.
 
+.. [3]  |gur|_
 
-.. [3]  |ur-package-info|_
+        Performs management and query operation on Ur mirrors.
+
+
+.. [4]  |lur|_
+
+        The Local User Repository *lur* is the
+        local user repository manager of
+        the User Repository *ur*, the program
+        which orchestrates Ur universal recipe
+        from source package build process.
+
+
+.. [5]  |pub|_
+
+        Reference program to publish application packages
+        on the Ur.
+
+
+.. [6]  |sissystemctl|_
+
+        Query or send control commands to the system manager.
+
+
+.. [7]  |aspe|_
+
+        Reference program to retrieve packages sources from the Ur,
+        the decentralized, distributed, uncensorable, undeletable
+        user repository and application store of Life and DogeOS.
+
+
+.. [8]  |ur-package-info|_
 
         Command to retrieve various
         informations about a package published on the
         user repository.
 
 
-.. [4]  |ur-packages|_
+.. [9]  |ur-packages|_
 
         User Repository packages' list management
 
 
-.. [5]  |ur-publishers|_
+.. [10]  |ur-publishers|_
 
         Command through which
         users can update and retrieve the list of the
@@ -73,22 +104,16 @@ See also
         as publishers.
 
 
-.. [6]  |ur-purchase|_
+.. [11]  |ur-purchase|_
 
         Command to make and manage purchases of applications
         of other media on the application store.
 
 
-.. [7]  |pub|_
-
-        Reference program to publish application packages
-        on the Ur.
+.. [12]  `Ur documentation`_
 
 
-.. [8]  `Ur documentation`_
-
-
-.. [9]  `Ur Github git repository`_
+.. [13]  `Ur Github git repository`_
 
 
 Bugs
