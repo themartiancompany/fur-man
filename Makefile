@@ -31,7 +31,7 @@ _DATA_TYPE ?= man
 _GHPAGES_CUSTOM_DOMAIN ?= true
 _DOMAIN_ROOT ?= humaninstrumentalityproject.org
 _DOMAIN ?= $(_PROJECT).$(_DATA_TYPE).$(_DOMAIN_ROOT)
-_DATA_DOMAIN ?= $(_PROJECT).$(_DATA_TYPE).$(_DOMAIN_ROOT)
+_DATA_DOMAIN ?= $(_PROJECT).data.$(_DOMAIN_ROOT)
 _GITHUB_NS ?= themartiancompany
 _GHPAGES_HTTP_URL ?= https://$(_GITHUB_NS).github.io/$(_PROJECT)-$(_DATA_TYPE)
 _GHPAGES_DATA_HTTP_URL ?= https://$(_GITHUB_NS).github.io/$(_PROJECT)-data
@@ -67,13 +67,6 @@ install: install-doc install-man
 
 gh-pages:
 
-	make \
-	  build-man-html
-	git \
-	  init \
-	    "build" \
-	    --initial-branch \
-	      "gh-pages" || \
 	git \
 	  clone \
 	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" \
@@ -81,6 +74,14 @@ gh-pages:
 	      "gh-pages" \
 	    "build" || \
 	true; \
+	git \
+	  init \
+	    "build" \
+	    --initial-branch \
+	      "gh-pages" || \
+	true; \
+	make \
+	  build-man-html; \
 	git \
 	  -C \
 	    "build" \
