@@ -38,7 +38,7 @@ GNU Bash reference client manual
 .. [1]  |fur|_
 
         Reference implementation of the Fallback Ur
-        Ur (User Repository) application store reference fallback binary
+        (User Repository) application store reference fallback binary
         package management program.
 
 
